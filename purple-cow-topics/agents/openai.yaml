@@ -1,0 +1,4 @@
+interface:
+  display_name: "紫牛爆款选题改造"
+  short_description: "用 MrBeast 紫牛效应把普通 AI/技术教程改造成高点击率爆款选题、封面与前 30 秒钩子"
+  default_prompt: "用 $purple-cow-topics 把我这个 AI 自动化或技术想法，改造成 3 个不同风格的紫牛爆款选题、封面方案和前 30 秒开场脚本。"
